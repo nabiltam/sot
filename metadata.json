@@ -1,0 +1,5 @@
+{
+  "name": "صوت الذكاء - Voice AI",
+  "description": "دردشة صوتية تفاعلية فورية مع الذكاء الاصطناعي باستخدام Gemini Live API",
+  "requestFramePermissions": ["microphone"]
+}
